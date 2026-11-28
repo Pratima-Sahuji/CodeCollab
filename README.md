@@ -49,11 +49,6 @@
 ---
 
 
-# 🏗️ System Architecture
-
-<p align="center">
-  <img src="docs/images/system-architecture.png" alt="Collaborative Code Editor System Architecture" width="100%">
-</p>
 
 > The diagram illustrates the complete system architecture, including the React client, REST APIs, Socket.IO communication, document-based collaboration rooms, MongoDB persistence.
 
@@ -258,15 +253,6 @@ npm --version
 ```
 
 ---
-
-## Clone the Repository
-
-```bash
-git clone https://github.com/indrajithas673/Collaborative-Code-Editor.git
-
-cd Collaborative-Code-Editor
-```
-
 ---
 
 ## Backend Setup
