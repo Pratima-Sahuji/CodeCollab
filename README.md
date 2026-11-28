@@ -1,11 +1,11 @@
-# 🚀 Collaborative Code Editor
+# 🚀 CodeCollab
 
 <p align="center">
-  <strong>A full-stack collaborative code editor demonstrating conflict-free real-time synchronization, secure document sharing, and production-ready cloud deployment.</strong>
+  <strong>A full-stack collaborative code editor demonstrating conflict-free real-time synchronization, secure document sharing.</strong>
 </p>
 
 <p align="center">
-  Built with <strong>React</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>Socket.IO</strong>, <strong>Yjs</strong>, <strong>Monaco Editor</strong>, <strong>MongoDB Atlas</strong>, <strong>Docker</strong>, and <strong>AWS EC2</strong>.
+  Built with <strong>React</strong>, <strong>Node.js</strong>, <strong>Express</strong>, <strong>Socket.IO</strong>, <strong>Yjs</strong>, <strong>Monaco Editor</strong>, <strong>Docker</strong>.
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Socket.IO-Real--Time-010101?logo=socket.io" alt="Socket.IO">
   <img src="https://img.shields.io/badge/Yjs-CRDT-FFB300" alt="Yjs">
   <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker" alt="Docker">
-  <img src="https://img.shields.io/badge/AWS-EC2-FF9900?logo=amazonaws" alt="AWS EC2">
+ 
 </p>
 
 <p align="center">
@@ -55,7 +55,7 @@
   <img src="docs/images/system-architecture.png" alt="Collaborative Code Editor System Architecture" width="100%">
 </p>
 
-> The diagram illustrates the complete system architecture, including the React client, REST APIs, Socket.IO communication, document-based collaboration rooms, MongoDB persistence, and production deployment on AWS EC2.
+> The diagram illustrates the complete system architecture, including the React client, REST APIs, Socket.IO communication, document-based collaboration rooms, MongoDB persistence.
 
 ---
 
@@ -65,9 +65,9 @@ Collaborative Code Editor is a production-grade full-stack web application that 
 
 Unlike traditional collaborative editors that rely on Operational Transforms (OT), this application uses **Conflict-free Replicated Data Types (CRDTs)** through **Yjs**, enabling deterministic conflict resolution and eventual consistency across all connected clients.
 
-The application combines a **React + Monaco Editor** frontend with a **Node.js/Express** backend, **Socket.IO** for real-time communication, and **MongoDB Atlas** for persistent document storage. Users can securely authenticate using JWT, create collaborative workspaces, share documents using role-based permissions, and collaborate in isolated document rooms with real-time synchronization.
+The application combines a **React + Monaco Editor** frontend with a **Node.js/Express** backend, **Socket.IO** for real-time communication, and for persistent document storage. Users can securely authenticate using JWT, create collaborative workspaces, share documents using role-based permissions, and collaborate in isolated document rooms with real-time synchronization.
 
-The project is fully containerized using Docker, reverse-proxied through Nginx, and has been successfully deployed on AWS EC2 using MongoDB Atlas as the cloud database.
+The project is fully containerized using Docker, reverse-proxied through Nginx, 
 
 ---
 ## 📊 Project Statistics
@@ -81,7 +81,7 @@ The project is fully containerized using Docker, reverse-proxied through Nginx, 
 | Real-Time Engine    |             Socket.IO + Yjs (CRDT) |
 | Authentication      |                       JWT + bcrypt |
 | Authorization       |   Role-Based Access Control (RBAC) |
-| Deployment          |           Docker + Nginx + AWS EC2 |
+| Deployment          |           Docker + Nginx           |
 | Collaboration Model | Document-Based Collaboration Rooms |
 | Communication       |             REST APIs + WebSockets |
 
@@ -139,15 +139,6 @@ MongoDB stores:
 - Collaborator permissions
 - Serialized Yjs document state
 
----
-
-## ☁️ Production Deployment
-
-- Multi-stage Docker builds
-- Docker Compose orchestration
-- Nginx reverse proxy
-- MongoDB Atlas
-- AWS EC2 deployment
 
 ---
 
@@ -161,7 +152,7 @@ MongoDB stores:
 | **Database** | MongoDB Atlas, Mongoose |
 | **Authentication & Security** | JWT, bcrypt, Role-Based Access Control (RBAC) |
 | **State Management** | React Context API |
-| **DevOps & Deployment** | Docker, Docker Compose, Nginx, AWS EC2 |
+| **DevOps & Deployment** | Docker, Docker Compose, Nginx |
 | **Developer Tooling** | Axios, React Hot Toast, ESLint |
 
 ---
@@ -332,26 +323,6 @@ docker compose up --build
 
 ---
 
-# ☁️ Production Deployment
-
-The project supports production deployment using Docker, Nginx, and AWS EC2.
-
-### Deployment Components
-
-- AWS EC2
-- Docker
-- Docker Compose
-- Nginx Reverse Proxy
-- MongoDB Atlas
-
-### Deployment Workflow
-
-1. Launch an AWS EC2 instance.
-2. Install Docker and Docker Compose or execute the provided `setup.sh` script.
-3. Configure the required environment variables.
-4. Build and start the application using Docker Compose.
-5. Nginx proxies both HTTP requests and WebSocket traffic to the application container.
-6. Express serves the production React build together with the REST APIs and Socket.IO server.
 
 > The repository includes `Dockerfile`, `docker-compose.yml`, `nginx.conf`, and `setup.sh` to reproduce the deployment environment.
 
@@ -486,11 +457,9 @@ making the codebase easier to understand and maintain.
 
 The application has been successfully deployed using:
 
-- AWS EC2
 - Docker
 - Docker Compose
 - Nginx Reverse Proxy
-- MongoDB Atlas
 
 demonstrating production deployment knowledge beyond local development.
 
@@ -507,7 +476,6 @@ Although the project is fully functional, several enhancements can further exten
 - Support multiple programming language execution.
 - Add Kubernetes deployment for horizontal scalability.
 - Implement rate limiting and API monitoring.
-- Introduce CI/CD pipelines using GitHub Actions.
 
 ---
 
@@ -542,8 +510,3 @@ Please ensure that code changes are well documented and follow the existing proj
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
-See the [LICENSE](LICENSE) file for more information.
